@@ -23,43 +23,22 @@ Execute the necessary commands/batch file for the desired output.
 # WINDOWS COMMANDS:
 ## Exercise 1: Basic Directory and File Operations
 Create a directory named "my-folder"
-
-## COMMAND AND OUTPUT
-
 Remove the directory "my-folder"
-
-## COMMAND AND OUTPUT
-
-
 Create the file Rose.txt
-
-## COMMAND AND OUTPUT
-
-
 Create the file hello.txt using echo and redirection
-
-## COMMAND AND OUTPUT
-
 Copy the file hello.txt into the file hello1.txt
-
-## COMMAND AND OUTPUT
-
 Remove the file hello1.txt
-
-## COMMAND AND OUTPUT
-
 List out the file hello1.txt in the current directory
-
-## COMMAND AND OUTPUT
-
 List out all the associated file extensions 
-
-## COMMAND AND OUTPUT
-
-
 Compare the file hello.txt and rose.txt
 
 ## COMMAND AND OUTPUT
+<img width="947" height="1012" alt="image" src="https://github.com/user-attachments/assets/fe2201bb-d9a7-4d44-99a2-27276513d014" />
+
+<img width="947" height="937" alt="image" src="https://github.com/user-attachments/assets/34b15a10-c802-4d33-94a2-503876c9883f" />
+
+<img width="942" height="242" alt="image" src="https://github.com/user-attachments/assets/63f805b9-ba80-4b98-9b10-1b008b90c04d" />
+
 
 ## Exercise 2: Advanced Batch Scripting
 Create a batch file named on the desktop. The batch file need to have a variable assigned with a desired name for ex. name="John" and display as "Hello, John".
@@ -69,6 +48,7 @@ Create a batch file named on the desktop. The batch file need to have a variable
 
 
 ## OUTPUT
+<img width="950" height="280" alt="image" src="https://github.com/user-attachments/assets/09799d1e-def4-4f2e-b34d-b941c6e11ae9" />
 
 
 
@@ -83,6 +63,7 @@ Handle invalid inputs for the continuation prompt (Y/N) gracefully.
 
 
 ## OUTPUT
+<img width="940" height="282" alt="image" src="https://github.com/user-attachments/assets/c75e9d26-fdec-48e3-b75f-30191052bd2c" />
 
 
 
@@ -93,6 +74,7 @@ Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1
 
 
 ## OUTPUT
+<img width="955" height="235" alt="image" src="https://github.com/user-attachments/assets/ce8534ef-493d-435f-836d-e98cd77a7737" />
 
 
 
@@ -106,6 +88,7 @@ Use pause to keep the command window open after displaying the message.
 Expected Output (if the file exists):
 
 ## OUTPUT
+<img width="952" height="262" alt="image" src="https://github.com/user-attachments/assets/c1067d75-3571-4020-b0e3-c4535eb9683b" />
 
 
 Write a batch script that displays a simple menu with three options:
@@ -116,6 +99,7 @@ The script should repeatedly display the menu until the user chooses to exit. Us
 
 
 ## OUTPUT
+<img width="957" height="465" alt="image" src="https://github.com/user-attachments/assets/475f50d0-07e4-4811-8a22-085d67416177" />
 
 
 
